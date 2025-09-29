@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 01</title>
+</head>
+
+<body>
+    <div class="foi-info" id="placeholder1"></div>
+    <script>
+        /*
+        Задание:
+        Выполните рефакторинг кода. Сделайте так, чтобы объекты создавались не через литералы, а через функцию конструктор.
+        */
+
+        function Fio (firstName, lastName)
+        {
+            this.firstName = firstName
+            this.lastName - lastName
+            this.showStats = function (element) {
+            element.insertAdjacentHTML("beforeend", `Ivan${this.firstName}" /><br />`);
+            element.insertAdjacentHTML("beforeend", `Ivanow${this.lastName}" /><br />`);
+        }
+    }
+
+        let fio1 = new Fio("Ivan", "Ivanov");
+        let fio2 = new Fio("Olga", "Petrovns");
+
+        let placeholder1 = document.querySelector("#placeholder1");
+        let placeholder2 = document.querySelector("#placeholder2");
+
+        fio1.showStats(placeholder1);
+        fio2.showStats(placeholder2);
+    </script>
+</body>
+
+</html>
